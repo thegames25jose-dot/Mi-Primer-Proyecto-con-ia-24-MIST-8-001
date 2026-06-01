@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>Juan Jose Encarnacion | Portafolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Reading progress bar -->
+<div id="readingProgress"></div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top glass-nav">
+    <div class="container d-flex justify-content-between align-items-center">
+        <a class="navbar-brand fw-bold" href="#">JJE<span class="text-primary">.</span></a>
+        <div class="d-flex gap-2 align-items-center">
+            <a href="#proyectos" class="btn btn-sm btn-outline-primary rounded-pill px-3 d-none d-md-inline-flex align-items-center gap-1">
+                <i class="bi bi-grid"></i> Proyectos
+            </a>
+            <a href="#contacto" class="btn btn-sm btn-primary rounded-pill px-3 d-none d-md-inline-flex align-items-center gap-1">
+                <i class="bi bi-chat-dots"></i> Contacto
+            </a>
+            <button id="themeToggle" class="btn rounded-pill border-0" aria-label="Cambiar modo">
+                <i class="bi bi-moon-fill"></i>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero-section d-flex align-items-center">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-7 fade-in-up">
+                <div class="mb-3">
+                    <span class="badge bg-success-subtle text-success px-3 py-2 rounded-pill">
+                        <span class="availability-dot"></span>Disponible para proyectos
+                    </span>
+                </div>
+                <h1 class="display-3 fw-bold">Hola, soy Juan Jose 👋</h1>
+                <p class="lead text-muted mb-4">Ingeniero En Sistemas Y Computación. Desarrollador web creativo, enfocado en crear experiencias modernas, rápidas y que convierten. Con mi primer app web llamada <strong>Mundo Tecno J.E.</strong></p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="#proyectos" class="btn-hero-primary">
+                        <i class="bi bi-grid-3x3-gap"></i>
+                        <span>Ver proyectos</span>
+                    </a>
+                    <a href="#contacto" class="btn-hero-outline">
+                        <i class="bi bi-chat-dots"></i>
+                        <span>Contáctame</span>
+                    </a>
+                    <a href="cv-juan-jose-encarnacion.pdf" id="downloadCV" class="btn-hero-outline" title="Descargar CV" download="CV-Juan-Jose-Encarnacion.pdf">
+                        <i class="bi bi-download"></i>
+                        <span>Descargar CV</span>
+                    </a>
+                </div>
+                <div class="mt-4 social-links d-flex gap-2">
+                    <a href="https://github.com/Juanjoseencarnacion" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+                        <i class="bi bi-github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a href="https://wa.me/18099937908" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+                        <i class="bi bi-whatsapp"></i>
+                    </a>
+                    <a href="mailto:Juanjoseencarnaciondejesus23@gmail.com" aria-label="Email" title="Enviar email">
+                        <i class="bi bi-envelope-fill"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-5 mt-5 mt-lg-0 fade-in-up" style="transition-delay:0.15s">
+                <div class="card p-4 shadow-sm border-0 profile-card text-center">
+                    <img src="https://lms2.oymas.edu.do/assets/avatar/assets/files/lS2tEfTtr9Jf7bx24-MIST-8-001-avatar.jpg"
+                         class="rounded-circle mx-auto mb-3 d-block"
+                         alt="Juan Jose Encarnacion"
+                         width="120" height="120"
+                         style="object-fit:cover; border: 3px solid var(--primary-light);">
+                    <h3>Juan Jose Encarnacion</h3>
+                    <p class="text-primary fw-semibold mb-2">Full Stack Developer</p>
+                    <p class="text-muted small mb-3">Santo Domingo, República Dominicana 🇩🇴</p>
+                    <div class="d-flex flex-wrap gap-2 justify-content-center mt-2">
+                        <span class="badge bg-primary-subtle text-primary p-2">HTML5</span>
+                        <span class="badge bg-primary-subtle text-primary p-2">CSS3</span>
+                        <span class="badge bg-primary-subtle text-primary p-2">JavaScript</span>
+                        <span class="badge bg-primary-subtle text-primary p-2">Bootstrap</span>
+                    </div>
+                    <hr class="my-3 opacity-25">
+                    <div class="row text-center g-2">
+                        <div class="col-4">
+                            <div class="fw-bold text-primary fs-5">3+</div>
+                            <div class="text-muted" style="font-size:0.72rem">Proyectos</div>
+                        </div>
+                        <div class="col-4">
+                            <div class="fw-bold text-primary fs-5">1+</div>
+                            <div class="text-muted" style="font-size:0.72rem">Apps</div>
+                        </div>
+                        <div class="col-4">
+                            <div class="fw-bold text-primary fs-5">100%</div>
+                            <div class="text-muted" style="font-size:0.72rem">Dedicación</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Sobre mí -->
+<section id="sobre-mi" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-2 section-heading fade-in-up">Sobre mí <i class="bi bi-stars"></i></h2>
+        <div class="mt-5 row justify-content-center">
+            <div class="col-lg-8 fade-in-up">
+                <p class="text-center fs-5 text-muted">Apasionado por el desarrollo web, enfocado en crear sitios limpios, rápidos y bien estructurados siguiendo las mejores prácticas de la industria.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Habilidades -->
+<section id="habilidades" class="py-5 bg-body-secondary">
+    <div class="container">
+        <h2 class="text-center mb-5 section-heading fade-in-up">Habilidades 🛠️</h2>
+        <div class="row g-4">
+            <div class="col-6 col-md-3 fade-in-up">
+                <div class="card p-4 border-0 shadow-sm h-100 text-center skill-card">
+                    <i class="bi bi-filetype-html display-4 text-primary skill-icon mb-2"></i>
+                    <h5 class="mb-1">HTML5</h5>
+                    <p class="text-muted small mb-0">Semántico y accesible</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 fade-in-up" style="transition-delay:0.08s">
+                <div class="card p-4 border-0 shadow-sm h-100 text-center skill-card">
+                    <i class="bi bi-palette-fill display-4 text-primary skill-icon mb-2"></i>
+                    <h5 class="mb-1">CSS3</h5>
+                    <p class="text-muted small mb-0">Animaciones y layouts</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 fade-in-up" style="transition-delay:0.16s">
+                <div class="card p-4 border-0 shadow-sm h-100 text-center skill-card">
+                    <i class="bi bi-braces display-4 text-primary skill-icon mb-2"></i>
+                    <h5 class="mb-1">JavaScript</h5>
+                    <p class="text-muted small mb-0">ES6+ y DOM</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 fade-in-up" style="transition-delay:0.24s">
+                <div class="card p-4 border-0 shadow-sm h-100 text-center skill-card">
+                    <i class="bi bi-bootstrap-fill display-4 text-primary skill-icon mb-2"></i>
+                    <h5 class="mb-1">Bootstrap</h5>
+                    <p class="text-muted small mb-0">Diseño responsivo</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Proyectos -->
+<section id="proyectos" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-2 section-heading fade-in-up">Proyectos destacados 🚀</h2>
+        <p class="text-center text-muted mt-4 mb-5 fade-in-up">Algunos de los proyectos en los que he trabajado.</p>
+        <div class="row g-4">
+            <!-- Proyecto 1 -->
+            <div class="col-md-4 fade-in-up">
+                <div class="card p-4 border-0 shadow-sm h-100 project-card">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <i class="bi bi-laptop fs-1 text-primary project-icon"></i>
+                        <span class="badge bg-success-subtle text-success rounded-pill">Completado</span>
+                    </div>
+                    <h5 class="mt-1 mb-1">Landing Page</h5>
+                    <p class="text-muted small mb-3">Sitio web moderno, responsivo y optimizado para SEO con alto rendimiento en Google PageSpeed.</p>
+                    <div class="d-flex flex-wrap gap-1 mb-3">
+                        <span class="badge bg-primary-subtle text-primary">HTML</span>
+                        <span class="badge bg-primary-subtle text-primary">CSS</span>
+                        <span class="badge bg-primary-subtle text-primary">JS</span>
+                    </div>
+                    <div class="d-flex gap-2 mt-auto">
+                        <a href="#" class="btn-project btn-project-filled" target="_blank" rel="noopener">
+                            <i class="bi bi-eye"></i> Ver demo
+                        </a>
+                        <a href="https://github.com/Juanjoseencarnacion" class="btn-project btn-project-outline" target="_blank" rel="noopener">
+                            <i class="bi bi-github"></i> Código
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- Proyecto 2 -->
+            <div class="col-md-4 fade-in-up" style="transition-delay:0.1s">
+                <div class="card p-4 border-0 shadow-sm h-100 project-card">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <i class="bi bi-cart-check fs-1 text-primary project-icon"></i>
+                        <span class="badge bg-warning-subtle text-warning rounded-pill">En progreso</span>
+                    </div>
+                    <h5 class="mt-1 mb-1">Tienda Online</h5>
+                    <p class="text-muted small mb-3">E-commerce con catálogo interactivo, carrito de compras y sistema de filtros avanzados.</p>
+                    <div class="d-flex flex-wrap gap-1 mb-3">
+                        <span class="badge bg-primary-subtle text-primary">Bootstrap</span>
+                        <span class="badge bg-primary-subtle text-primary">JS</span>
+                        <span class="badge bg-primary-subtle text-primary">API</span>
+                    </div>
+                    <div class="d-flex gap-2 mt-auto">
+                        <a href="#" class="btn-project btn-project-filled" target="_blank" rel="noopener">
+                            <i class="bi bi-eye"></i> Ver demo
+                        </a>
+                        <a href="https://github.com/Juanjoseencarnacion" class="btn-project btn-project-outline" target="_blank" rel="noopener">
+                            <i class="bi bi-github"></i> Código
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- Proyecto 3 -->
+            <div class="col-md-4 fade-in-up" style="transition-delay:0.2s">
+                <div class="card p-4 border-0 shadow-sm h-100 project-card">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <i class="bi bi-graph-up-arrow fs-1 text-primary project-icon"></i>
+                        <span class="badge bg-primary-subtle text-primary rounded-pill">Destacado</span>
+                    </div>
+                    <h5 class="mt-1 mb-1">Dashboard Admin</h5>
+                    <p class="text-muted small mb-3">Panel de control administrativo con gráficas en tiempo real, tablas de datos y gestión de usuarios.</p>
+                    <div class="d-flex flex-wrap gap-1 mb-3">
+                        <span class="badge bg-primary-subtle text-primary">Bootstrap</span>
+                        <span class="badge bg-primary-subtle text-primary">Charts</span>
+                        <span class="badge bg-primary-subtle text-primary">CSS</span>
+                    </div>
+                    <div class="d-flex gap-2 mt-auto">
+                        <a href="#" class="btn-project btn-project-filled" target="_blank" rel="noopener">
+                            <i class="bi bi-eye"></i> Ver demo
+                        </a>
+                        <a href="https://github.com/Juanjoseencarnacion" class="btn-project btn-project-outline" target="_blank" rel="noopener">
+                            <i class="bi bi-github"></i> Código
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contacto -->
+<section id="contacto" class="py-5 bg-body-secondary">
+    <div class="container col-md-6">
+        <h2 class="text-center mb-2 section-heading fade-in-up">Contáctame 📩</h2>
+        <p class="text-center text-muted mt-4 mb-4 fade-in-up">¿Tienes un proyecto en mente? Hablemos.</p>
+        <form id="contactForm" class="card p-4 shadow-sm border-0 contact-card fade-in-up">
+            <div class="mb-3">
+                <label for="inputNombre" class="form-label fw-semibold">Nombre</label>
+                <input type="text" class="form-control" id="inputNombre" placeholder="Tu nombre completo" required minlength="2">
+            </div>
+            <div class="mb-3">
+                <label for="inputCorreo" class="form-label fw-semibold">Correo</label>
+                <input type="email" class="form-control" id="inputCorreo" placeholder="tu@correo.com" required>
+            </div>
+            <div class="mb-1">
+                <label for="inputMensaje" class="form-label fw-semibold">Mensaje</label>
+                <textarea class="form-control" id="inputMensaje" rows="4" placeholder="Cuéntame sobre tu proyecto..." required maxlength="500"></textarea>
+            </div>
+            <div class="text-end mb-3">
+                <span class="char-counter" id="charCounter">0 / 500</span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit w-100" id="submitBtn">
+                <span class="btn-text"><i class="bi bi-send"></i> Enviar mensaje</span>
+                <span class="btn-loading d-none">
+                    <span class="spinner-border spinner-border-sm me-2" role="status"></span>Enviando...
+                </span>
+            </button>
+        </form>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-4 text-center">
+    <p class="mb-1">Hecho con ❤️ por <strong>Juan Jose Encarnacion</strong></p>
+    <p class="text-muted small">
+        <a href="https://github.com/Juanjoseencarnacion" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a> ·
+        <a href="mailto:Juanjoseencarnaciondejesus23@gmail.com">Email</a>
+    </p>
+</footer>
+
+<!-- Back to top -->
+<button id="backToTop" aria-label="Volver arriba">
+    <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- Toast -->
+<div class="toast-notification" id="toast">
+    <i class="bi bi-check-circle-fill"></i>
+    <span id="toastMsg">¡Mensaje enviado!</span>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
